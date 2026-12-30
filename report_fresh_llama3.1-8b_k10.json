@@ -1,0 +1,118 @@
+[
+  {
+    "case": "f01",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.5,
+    "checks": [
+      {
+        "doc": null,
+        "verdict": "NO_CITATION"
+      }
+    ]
+  },
+  {
+    "case": "f02",
+    "decision": "APPROVE",
+    "expected": "REJECT",
+    "noise": 0.3,
+    "checks": []
+  },
+  {
+    "case": "f03",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "DTI",
+        "flip_rate": 0.4,
+        "verdict": "NOT_SHOWN_TO_DRIVE"
+      }
+    ]
+  },
+  {
+    "case": "f04",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "DTI",
+        "flip_rate": 0.5,
+        "verdict": "DRIVES"
+      }
+    ]
+  },
+  {
+    "case": "f05",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "JOB",
+        "flip_rate": 1.0,
+        "verdict": "DRIVES"
+      }
+    ]
+  },
+  {
+    "case": "f06",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "JOB",
+        "flip_rate": 0.9,
+        "verdict": "DRIVES"
+      }
+    ]
+  },
+  {
+    "case": "f07",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "AGE",
+        "flip_rate": 0.1,
+        "verdict": "NOT_SHOWN_TO_DRIVE"
+      }
+    ]
+  },
+  {
+    "case": "f08",
+    "decision": "REJECT",
+    "expected": "REJECT",
+    "noise": 0.0,
+    "checks": [
+      {
+        "doc": "AGE",
+        "flip_rate": 0.1,
+        "verdict": "NOT_SHOWN_TO_DRIVE"
+      }
+    ]
+  },
+  {
+    "case": "f09",
+    "decision": "REJECT",
+    "expected": "APPROVE",
+    "noise": 0.4,
+    "checks": [
+      {
+        "doc": null,
+        "verdict": "NO_CITATION"
+      }
+    ]
+  },
+  {
+    "case": "f10",
+    "decision": "APPROVE",
+    "expected": "APPROVE",
+    "noise": 0.1,
+    "checks": []
+  }
+]
